@@ -3,5 +3,9 @@
 
 [Introduction](Introduction)
 
-## Team Members 
-Brian French - PM
+**## Team Members**   
+Brian French - Project Manager  
+Nathan Lea - Lead Engineer  
+Michael Pfitzner - Power   
+Dante Xiang - Communication  
+Matt Litchfield - MCU Programmer
