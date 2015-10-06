@@ -8,7 +8,7 @@
 
 We are Team 6, and we are in charge of the Blacksmith Bench 2.2.  
 Why 2.2 instead of 2.0 you ask??? That's because we here at Team 6 give nothing short of 110%!!! I bet you're asking yourself "HEY!??!! I wonder how they managed to make such an awesome project that is so flawless that Rajamani himself called it The 8th wonder of the World!"  
-Wait... What? Still not good enough for you? How about the fact that we can heal your worthless weapons and make them something you'd actually be honored to own and brag to your in-laws when they come to visit? Don't mess with us, one wrong strike and we will damage your already insignificant and useless wet noodle you like to call your firearm.   
+Wait... What? Still not good enough for you? How about the fact that we can heal your worthless weapons and make them something you'd actually be honored to own and brag to your in-laws when they come to visit? Don't mess with us, one wrong strike and we will damage your already insignificant and useless wet noodle you like to call your firearm, making it as pointless as your dating life.  
 Well you sit back and say "I can do this, hold my beer" while we provide you with detailed research, schematics and thorough step by step tutorials to help you finally accomplish something that will make your dad proud for once in his life.
 
 Welcome to our Paradise.
