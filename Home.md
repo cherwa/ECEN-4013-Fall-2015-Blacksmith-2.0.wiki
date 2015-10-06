@@ -3,7 +3,7 @@
 ![SD1](http://1.bp.blogspot.com/_xtB0KNQ8WrY/S8243XDsu4I/AAAAAAAAAEk/lwDgbFwAUOY/s1600/acme_logo1.gif)  
 
 
-**## INTRODUCTION**
+## INTRODUCTION
 Welcome to Senior Design I!
 
 We are Team 6, and we are in charge of the Blacksmith Bench 2.2.
