@@ -1,4 +1,4 @@
-Hit Indicator Hardware  
+# Hit Indicator Hardware  
 
 Option #1 – RG LED Matrix using SIPO 74HC165 (“Serial in Parallel Out”)
 [3] Learn.sparkfun.com, 'Shift Registers - learn.sparkfun.com', 2015. [Online]. Available: https://learn.sparkfun.com/tutorials/shift-registers. [Accessed: 26- Sep- 2015].
