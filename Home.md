@@ -3,7 +3,7 @@
 
 [Introduction](Introduction)
 
-**## Team Members**   
+## **Team Members**   
 Brian French - Project Manager  
 Nathan Lea - Lead Engineer  
 Michael Pfitzner - Power   
