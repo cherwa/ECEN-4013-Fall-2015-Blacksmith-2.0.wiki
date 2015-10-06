@@ -1,4 +1,4 @@
-Speaker Specs
+# Speaker Specs
 
 OPTION #1
 [1]2. Ohm, F. Buyouts and 1. 2-7/8" square, '"2-7/8" Square Frame Mini Speaker 16 Ohm" from www.parts-express.com!', Parts-express.com, 2015. [Online]. Available: http://www.parts-express.com/2-7-8-square-frame-mini-speaker-16-ohm--289-112#lblProductDetails. [Accessed: 25- Sep- 2015].
