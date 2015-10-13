@@ -11,7 +11,6 @@
 
 [Amplifier](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Amplifier)
 
-
 [Forge Indicator Hardware] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-Indicator-Hardware)
 
 [Forge Indicator Packaging] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-indicator-Packaging)
