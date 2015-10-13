@@ -1,10 +1,11 @@
 #Welcome to the ECEN-4013-Fall-2015-Blacksmith-2.0 wiki!
 
 ![SD1](http://1.bp.blogspot.com/_xtB0KNQ8WrY/S8243XDsu4I/AAAAAAAAAEk/lwDgbFwAUOY/s1600/acme_logo1.gif)  
-
+***
 
 ## INTRODUCTION
 **Welcome to Senior Design I!**
+***
 
 We are Team 6, and we are in charge of the Blacksmith Bench 2.2.  
 Why 2.2 instead of 2.0 you ask??? That's because we here at Team 6 give nothing short of 110%!!! I bet you're asking yourself "HEY!??!! I wonder how they managed to make such an awesome project that is so flawless that Rajamani himself called it The 8th wonder of the World!"  
@@ -13,13 +14,13 @@ Well you sit back and say "I can do this, hold my beer" while we provide you wit
 
 Welcome to our Paradise.
 
-
+***
 ## **Team Members**   
 + Brian French - Project Manager  
 + Nathan Lea - Lead Engineer  
 + Michael Pfitzner - Power   
 + Dante Xiang - Communication  
 + Matt Litchfield - MCU Programmer
-
+***
 ## **Current Block Diagram**
 ![block](http://i.imgur.com/T8CcwKN.png?1)
