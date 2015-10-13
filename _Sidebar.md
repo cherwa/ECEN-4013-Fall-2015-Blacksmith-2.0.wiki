@@ -33,6 +33,8 @@
 [Packaging Bench](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Packaging-bench)
 
 [Power Regulation] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Power-Regulation)
+
+[SD Card Reader](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/SD-Card-Reader)
 # Prototyping
 # [Integration 1]
 # [Integration 2]
