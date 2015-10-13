@@ -9,6 +9,8 @@
 [Amplifier](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Amplifier)
 
 [Block Diagram] (http://senior1.nathanlea.com/block%20diagram/2015/09/26/block-diagram-v1.5/)
+
+[Forge Indicator Hardware] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-Indicator-Hardware)
 # Prototyping
 # [Integration 1]
 # [Integration 2]
