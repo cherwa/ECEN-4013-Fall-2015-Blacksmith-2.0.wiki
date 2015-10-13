@@ -1,6 +1,6 @@
 NTAG213             0.65 
 
-NFC PVC Card  -  http://nfctags.tagstand.com/collections/ntag213/products/blank-nfc-pvc-card-ntag213 
+NFC PVC Card  -  (http://nfctags.tagstand.com/collections/ntag213/products/blank-nfc-pvc-card-ntag213) 
 
 Features 
 
