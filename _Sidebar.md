@@ -2,7 +2,7 @@
 
 # Team Documentation
 
-[Block Diagrams]
+[Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Block-Diagrams)
 
 # Research
 [3 Axis, Digital Accelerometer ](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/3-Axis,-Digital-Accelerometer)   
