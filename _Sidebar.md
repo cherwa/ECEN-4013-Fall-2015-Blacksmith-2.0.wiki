@@ -5,7 +5,7 @@
 [Block Diagrams] (http://senior1.nathanlea.com/block%20diagram/2015/10/12/block-diagram-v1.6/)
 
 # Research
-[3 Axis, Digital Accelerometer ](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/3-Axis,-Digital-Accelerometer)
+[3 Axis, Digital Accelerometer ](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/3-Axis,-Digital-Accelerometer)  
 
 [Amplifier](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Amplifier)
 
