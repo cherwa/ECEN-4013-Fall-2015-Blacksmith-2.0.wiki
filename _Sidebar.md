@@ -23,6 +23,8 @@
 [LED Cube 8x8x8] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-Cube-8x8x8)
 
 [MCU Supporting Hardware-layout] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/MCU-supporting-hardware-layout)
+
+[MEMS Motion Sensor](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/MEMS-motion-sensor)
 # Prototyping
 # [Integration 1]
 # [Integration 2]
