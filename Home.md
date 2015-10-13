@@ -21,8 +21,8 @@ Welcome to our Paradise.
 + Nathan Lea - Lead Engineer  
 + Michael Pfitzner - Power   
 + Dante Xiang - Communication  
-+ Matt Litchfield - MCU Programmer
-***   
++ Matt Litchfield - MCU Programmer   
 
+***
 ## **Current Block Diagram**
 ![block](http://i.imgur.com/T8CcwKN.png?1)
