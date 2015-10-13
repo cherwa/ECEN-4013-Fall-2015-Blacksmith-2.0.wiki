@@ -15,11 +15,11 @@ Welcome to our Paradise.
 
 
 ## **Team Members**   
-Brian French - Project Manager  
-Nathan Lea - Lead Engineer  
-Michael Pfitzner - Power   
-Dante Xiang - Communication  
-Matt Litchfield - MCU Programmer
++ Brian French - Project Manager  
++ Nathan Lea - Lead Engineer  
++ Michael Pfitzner - Power   
++ Dante Xiang - Communication  
++ Matt Litchfield - MCU Programmer
 
 ## **Current Block Diagram**
 ![block]
