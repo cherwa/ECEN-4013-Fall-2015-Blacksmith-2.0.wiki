@@ -38,6 +38,8 @@
 [Speakers](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Speakers)
 
 [Weapons Matrix](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Weapon-Matrix-Specs)
+
+[Weapon USB Charger](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Weapon-USB-Charging)
 # Prototyping
 # [Integration 1]
 # [Integration 2]
