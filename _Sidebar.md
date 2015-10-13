@@ -15,6 +15,8 @@
 [Forge Indicator Hardware] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-Indicator-Hardware)
 
 [Forge Indicator Packaging] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-indicator-Packaging)
+
+[NFC Reader] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/High-Performance-NFC-reader-solution)
 # Prototyping
 # [Integration 1]
 # [Integration 2]
