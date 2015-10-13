@@ -1,4 +1,7 @@
 Option #1	LED Cube 8x8x8
+
+![block](http://i.imgur.com/yWFqRJU.gifv)
+
 Instructables.com, 'LED Cube 8x8x8', 2015. [Online]. Available: http://www.instructables.com/id/Led-Cube-8x8x8/?ALLSTEPS. [Accessed: 29- Sep- 2015]. 
 Instructables.com, 'How to build a 8x8x8 led cube (English version)', 2015. [Online]. Available: http://www.instructables.com/id/How-to-build-a-8x8x8-led-cube-English-version/?ALLSTEPS. [Accessed: 29- Sep- 2015].
 Main Components need
