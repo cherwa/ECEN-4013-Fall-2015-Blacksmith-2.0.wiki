@@ -25,6 +25,9 @@ Option #2
 
 ![block](http://i.imgur.com/fP9wlv3.png)
 [2]V. Ohm and V. Designed to fit the bill for a wide range of audio applications, '"Visaton FRS5-8 2" Full-Range Speaker 8 Ohm" from www.parts-express.com!', Parts-express.com, 2015. [Online]. Available: http://www.parts-express.com/visaton-frs5-8-2-full-range-speaker-8-ohm--292-536. [Accessed: 25- Sep- 2015].
+
+![block](http://i.imgur.com/frSLHwy.png)
+
 These speakers are a little bit pricier ($9.89). They do however serve the same purpose with a better sound quality and larger range. Power handling can be between 5-8 watts which will provide a much louder and clearer sound. This speaker will also function as low as 1 watt according to the specs and datasheets.  
 
 Point Value – 5 This is a low value because outside of purchasing them and researching the correct speakers needed there is minimum construction in the final product. There is a chance that this will receive 0 point value and reassigned elsewhere. (Most likely in the amplifier since that will be from scratch)
