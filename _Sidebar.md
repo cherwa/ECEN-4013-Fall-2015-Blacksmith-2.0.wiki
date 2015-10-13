@@ -19,6 +19,8 @@
 [NFC Reader] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/High-Performance-NFC-reader-solution)
 
 [IR-LEDS] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/IR-LEDS)
+
+[LED Cube 8x8x8] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-Cube-8x8x8)
 # Prototyping
 # [Integration 1]
 # [Integration 2]
