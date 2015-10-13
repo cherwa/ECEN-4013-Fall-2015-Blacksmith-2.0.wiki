@@ -9,7 +9,7 @@ Frosted plexi glass
 
 The best option and variety of choices I found come from http://www.estreetplastics.com/Frosted_Plexiglass_s/142.htm
 
-http://i.imgur.com/TlvuMQm.jpg
+![block](http://i.imgur.com/TlvuMQm.jpg)
 
 It will help separate the Layers of LED’s. My plan is to build an 8X8 and stack the layers on top of each other. The plexi glass will separate each section of 8X8 so that the wires will not touch. It will be treated as an 8X64 during the software programming.  
 Option #2 – NOTHING Redistribute points
