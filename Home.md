@@ -22,6 +22,7 @@ Welcome to our Paradise.
 + Michael Pfitzner - Power   
 + Dante Xiang - Communication  
 + Matt Litchfield - MCU Programmer
-***
+***   
+
 ## **Current Block Diagram**
 ![block](http://i.imgur.com/T8CcwKN.png?1)
