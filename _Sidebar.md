@@ -3,7 +3,7 @@
 # Team Documentation
 
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Block-Diagrams)
-
+***
 # Research
 [3 Axis, Digital Accelerometer ](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/3-Axis,-Digital-Accelerometer)   
 [Amplifier](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Amplifier)   
@@ -22,9 +22,12 @@
 [Speakers](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Speakers)   
 [Weapons Matrix](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Weapon-Matrix-Specs)   
 [Weapon USB Charger](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Weapon-USB-Charging)
+***
 # Prototyping
 [Nothing](Nothing)
+***
 # [Integration 1]
 [Nothing](Nothing)
+***
 # [Integration 2]
 [Nothing](Nothing)
