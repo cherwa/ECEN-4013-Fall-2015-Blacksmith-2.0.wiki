@@ -2,7 +2,7 @@
 
 # Team Documentation
 
-[Block Diagram] (http://senior1.nathanlea.com/block%20diagram/2015/10/12/block-diagram-v1.6/)
+[Up to date Block Diagram] (http://senior1.nathanlea.com/block%20diagram/2015/10/12/block-diagram-v1.6/)
 
 
 
