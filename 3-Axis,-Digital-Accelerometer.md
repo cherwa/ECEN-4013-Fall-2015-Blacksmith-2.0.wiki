@@ -1,5 +1,7 @@
 MMA8451Q            1.82 
-[http://i.imgur.com/1IYJjGd.jpg?1]
+
+http://i.imgur.com/1IYJjGd.jpg?1
+
 3-Axis, Digital Accelerometer 
 
 Description 
