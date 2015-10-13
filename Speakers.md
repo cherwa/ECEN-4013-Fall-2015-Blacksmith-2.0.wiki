@@ -1,6 +1,9 @@
 # Speaker Specs
 
 OPTION #1
+
+![block](http://i.imgur.com/wSCe77K.png)
+
 [1]2. Ohm, F. Buyouts and 1. 2-7/8" square, '"2-7/8" Square Frame Mini Speaker 16 Ohm" from www.parts-express.com!', Parts-express.com, 2015. [Online]. Available: http://www.parts-express.com/2-7-8-square-frame-mini-speaker-16-ohm--289-112#lblProductDetails. [Accessed: 25- Sep- 2015].
 
 The reason I chose this to be our #1 spot of speakers is almost completely due to cost. None of us has all the money to buy 20$ speakers. Also there was discussion of buying multiple speakers in case of an emergency if one of them was to break. So these speakers at 99 cents were a clear choice. The product also will work at a low voltage and current. 5V and 100mA
