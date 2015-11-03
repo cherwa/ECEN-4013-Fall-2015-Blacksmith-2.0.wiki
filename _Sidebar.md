@@ -32,7 +32,13 @@
 
 ***
 # Prototyping
-[Nothing](Nothing)
+### Nathan Lea (LE)
+
+### Brian French (PM)
+
+### Dante (Communication) 
+
+### Michael (Power)
 ***
 # [Integration 1]
 [Nothing](Nothing)
