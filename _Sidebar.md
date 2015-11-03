@@ -36,7 +36,7 @@
 [Master PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Master-PCB)
 
 ### Nathan Lea (LE)
-
+[Matrix Hit Indicator]
 ### Brian French (PM)
 
 
