@@ -33,7 +33,7 @@
 ***
 # Prototyping
 ### Blacksmith Bench
-[Master PCB]
+[Master PCB](http://i.imgur.com/lkEcpzW.png)
 
 ### Nathan Lea (LE)
 
