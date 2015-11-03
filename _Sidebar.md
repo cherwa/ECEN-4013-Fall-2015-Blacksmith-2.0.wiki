@@ -63,11 +63,13 @@
 # [Integration 1]
 ### Nathan Lea (LE)   
 ### Brian French (PM)   
+### Dante (Communication)   
 ### Michael (Power)   
-### Dante (Communication)    
+### Matt (MCU)   
 ***
 # [Integration 2]
 ### Nathan Lea (LE)   
 ### Brian French (PM)   
-### Michael (Power)   
 ### Dante (Communication)   
+### Michael (Power)   
+### Matt (MCU)   
