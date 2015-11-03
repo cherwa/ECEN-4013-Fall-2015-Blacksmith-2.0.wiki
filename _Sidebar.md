@@ -45,7 +45,7 @@
 [LED Cube PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-CUBE-PCB)
 
 ### Michael (Power)
-[MCU PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/MCU-PCB)
+[MCU PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/MCU-PCB)   
 [MCU Schematic](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/MCU-Schematic)
 ***
 # [Integration 1]
