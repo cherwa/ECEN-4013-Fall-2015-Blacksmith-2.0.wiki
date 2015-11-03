@@ -5,6 +5,7 @@
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Block-Diagrams)
 ***
 # Research
+***
 ### Nathan Lea (LE)
 [Multiprotocol Fully Integrated 13.56 MHz RFID and Near Field Communication Transceiver](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Multiprotocol-Fully-Integrated-13.56-MHz-RFID-and-Near-Field-Communication-Transceiver)   
 [3 Axis, Digital Accelerometer ](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/3-Axis,-Digital-Accelerometer)   
