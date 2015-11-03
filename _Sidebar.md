@@ -39,6 +39,7 @@
 
 ### Brian French (PM)
 
+
 ### Dante (Communication) 
 [LED Cube PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-CUBE-PCB)
 
