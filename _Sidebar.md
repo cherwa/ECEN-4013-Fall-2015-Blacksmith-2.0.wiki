@@ -58,7 +58,13 @@
 
 ***
 # [Integration 1]
-[Nothing](Nothing)
+### Nathan Lea (LE)   
+### Brian French (PM)   
+### Michael (Power)   
+### Dante (Communication)    
 ***
 # [Integration 2]
-[Nothing](Nothing)
+### Nathan Lea (LE)   
+### Brian French (PM)   
+### Michael (Power)   
+### Dante (Communication)   
