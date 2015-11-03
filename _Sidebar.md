@@ -37,7 +37,7 @@
 ### Brian French (PM)
 
 ### Dante (Communication) 
-[LED Cube PCB](http://i.imgur.com/sc0LyJG.png)
+[LED Cube PCB]
 
 ### Michael (Power)
 ***
