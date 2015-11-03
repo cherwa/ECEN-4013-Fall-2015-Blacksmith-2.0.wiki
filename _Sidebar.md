@@ -5,10 +5,12 @@
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Block-Diagrams)
 ***
 # Research
-# Nathan Lea (LE)
+### Nathan Lea (LE)
 [3 Axis, Digital Accelerometer ](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/3-Axis,-Digital-Accelerometer)   
+[NFC-PVP Card] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/NFC-PVP-Card)   
 [NFC Reader] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/High-Performance-NFC-reader-solution)  
 [MEMS Motion Sensor](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/MEMS-motion-sensor)   
+### Brian French (PM)
 [Amplifier](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Amplifier)   
 [Forge Indicator Hardware] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-Indicator-Hardware)   
 [Forge Indicator Packaging] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-indicator-Packaging)    
