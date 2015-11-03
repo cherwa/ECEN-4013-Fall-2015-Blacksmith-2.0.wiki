@@ -37,6 +37,8 @@
 
 ### Nathan Lea (LE)
 [NFC PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/NFC-PCB)
+[NFC Schematic](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/NFC-Schematic)
+
 ### Brian French (PM)
 [Matrix Hit Indicator](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Matrix-Hit-Indicator)   
   [Matrix PCB](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Matrix-PCB)
