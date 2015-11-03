@@ -17,7 +17,7 @@
 [Forge Indicator Hardware] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-Indicator-Hardware)  
 [SD Card Reader](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/SD-Card-Reader)   
 [Speakers](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Speakers)   
-[Packaging]
+[Packaging](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Packaging)
 ### Dante (Communication) 
 [Forge Indicator Packaging] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Forge-indicator-Packaging)     
 [LED Cube 8x8x8] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-Cube-8x8x8)  
