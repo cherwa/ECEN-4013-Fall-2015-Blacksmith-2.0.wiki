@@ -1,1 +1,1 @@
-<video src=" https://www.youtube.com/watch?v=h4wiYaSSLi8" width="320" height="200" controls preload></video>
+<video src=" https://www.youtube.com/watch?v=h4wiYaSSLi8" width="320" height="200"></video>
