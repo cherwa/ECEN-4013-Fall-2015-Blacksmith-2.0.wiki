@@ -1,1 +1,1 @@
-<ignvideo>https://www.youtube.com/watch?v=h4wiYaSSLi8</ignvideo>
+<youtube>https://www.youtube.com/watch?v=h4wiYaSSLi8</youtube>
