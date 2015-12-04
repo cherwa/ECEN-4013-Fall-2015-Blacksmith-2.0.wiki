@@ -62,7 +62,8 @@
 ***
 # [Integration 1]
 ### Nathan Lea (LE)   
-### Brian French (PM)   
+### Brian French (PM) 
+[Hit Indicator](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki)  
 ### Dante (Communication)   
 [LED Cube] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-CUBE)
 ### Michael (Power)   
