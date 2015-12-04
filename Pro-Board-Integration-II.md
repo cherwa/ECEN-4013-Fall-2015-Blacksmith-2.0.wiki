@@ -9,5 +9,7 @@ All Boards
 MCU Hardware pro board
 ![Block](http://i.imgur.com/4raqXMK.jpg)   
 Scroll Indicator 8X32 RG LED Matrix 
-![Block](http://i.imgur.com/h8gQpe3.jpg)
-![Block](http://i.imgur.com/uCdtI3D.jpg)
+![Block](http://i.imgur.com/h8gQpe3.jpg)   
+Hit Indicator Pro Board
+![Block](http://i.imgur.com/uCdtI3D.jpg)   
+Power Pro Board
