@@ -6,3 +6,4 @@ Assorted Wires
 8X8 RG LED Matrix   
 
 ![Block](http://i.imgur.com/G4JvdAz.jpg)
+Shift Register Schematic
