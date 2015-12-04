@@ -69,7 +69,7 @@
 ### Dante (Communication)   
 [LED Cube] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-CUBE)
 ### Michael (Power)   
-[Bench Integration I] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Bench-Integration-I)
+[Bench Integration I Drawing] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Bench-Integration-I)
 ### Matt (MCU)   
 ***
 # [Integration 2]
