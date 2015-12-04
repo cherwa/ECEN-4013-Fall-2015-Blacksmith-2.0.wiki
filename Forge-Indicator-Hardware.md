@@ -4,3 +4,5 @@
 Assorted Wires   
 100 Ohm resistors   
 8X8 RG LED Matrix   
+
+![Block](http://i.imgur.com/G4JvdAz.jpg)
