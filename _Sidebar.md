@@ -63,7 +63,8 @@
 # Integration 1
 ### Nathan Lea (LE)   
 [IR](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/IR)   
-### Brian French (PM) 
+### Brian French (PM)   
+[IR Layout](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/IR-Integration-I) 
 [Hit Indicator](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Matrix-Hit-Indicator-Integration-I)    
 [LED Cube Construction](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-Cube-Hardware-Construction
 ) 
