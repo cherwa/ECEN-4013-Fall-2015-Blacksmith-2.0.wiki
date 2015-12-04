@@ -1,7 +1,7 @@
   
 [1] Ti.com, 'Audio Amplifier IC | Audio IC Chips | Audio | TI.com', 2015. [Online]. Available: http://www.ti.com/lsds/ti/analog/audio/audio_overview.page?DCMP=TI_Error&HQS=Other+OT+error_p_audio. [Accessed: 29- Sep- 2015]. TAS2552 4.0-W Class-D Mono Audio Amplifier with Class-G Boost and Speaker Sense
 
-
+![Block](http://i.imgur.com/HW2nIZG.jpg)
 
 
 SparkFun Audio-Sound Breakout - WTV020SD
