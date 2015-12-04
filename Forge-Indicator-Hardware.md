@@ -7,3 +7,5 @@ Assorted Wires
 
 ![Block](http://i.imgur.com/G4JvdAz.jpg)
 Shift Register Schematic
+
+![Block](http://i.imgur.com/Yh5xiuy.png)
