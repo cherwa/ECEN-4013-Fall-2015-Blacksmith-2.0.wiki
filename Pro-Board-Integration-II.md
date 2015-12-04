@@ -7,6 +7,7 @@ All Boards
 ![Block](http://i.imgur.com/BGnFFg3.jpg)
 ![Block](http://i.imgur.com/Lad3SJr.jpg)   
 MCU Hardware pro board
-![Block](http://i.imgur.com/4raqXMK.jpg)
+![Block](http://i.imgur.com/4raqXMK.jpg)   
+Scroll Indicator 8X32 RG LED Matrix 
 ![Block](http://i.imgur.com/h8gQpe3.jpg)
 ![Block](http://i.imgur.com/uCdtI3D.jpg)
