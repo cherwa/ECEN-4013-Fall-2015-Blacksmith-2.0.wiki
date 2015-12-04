@@ -67,7 +67,8 @@
 [IR Layout](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/IR-Integration-I) 
 [Hit Indicator](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Matrix-Hit-Indicator-Integration-I)    
 [LED Cube Construction](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-Cube-Hardware-Construction
-) 
+)   
+[Hammer and Anvil](https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/Hammer-and-Anvil)
 ### Dante (Communication)   
 [LED Cube] (https://github.com/cherwa/ECEN-4013-Fall-2015-Blacksmith-2.0/wiki/LED-CUBE)
 ### Michael (Power)   
