@@ -75,8 +75,3 @@
 ### Matt (MCU)   
 ***
 # [Integration 2]
-### Nathan Lea (LE)   
-### Brian French (PM)   
-### Dante (Communication)   
-### Michael (Power)   
-### Matt (MCU)   
